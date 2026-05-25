@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Interactive Photo Gallery</h1>
+
+    <!-- Khung hiển thị ảnh -->
+    <div id="image">
+        Di chuột qua một hình ảnh bên dưới để hiển thị ở đây.
+    </div>
+
+    <!-- Danh sách ảnh -->
+    <img src="https://picsum.photos/id/1015/200/150"
+         alt="Phong cảnh núi"
+         onmouseover="upDate(this)"
+         onmouseout="unDo()">
+
+    <img src="https://picsum.photos/id/1025/200/150"
+         alt="Chú chó dễ thương"
+         onmouseover="upDate(this)"
+         onmouseout="unDo()">
+
+    <img src="https://picsum.photos/id/1035/200/150"
+         alt="Bãi biển đẹp"
+         onmouseover="upDate(this)"
+         onmouseout="unDo()">
+
+    <script src="script.js"></script>
+
+</body>
+</html>
